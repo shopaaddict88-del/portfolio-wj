@@ -1250,6 +1250,10 @@
 .pk-pair{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:28px;}
 .pk-pair figure{margin:0; min-width:0;}
 .pk-pair img{display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#ece9e2;}
+.pk-six{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:28px;}
+.pk-six figure{margin:0; min-width:0;}
+.pk-six img{display:block; width:100%; aspect-ratio:4/5; object-fit:cover;}
+.pk-fit img{aspect-ratio:auto !important; height:auto; object-fit:fill;}
 .pk-pair figcaption{font-size:12px; color:var(--muted); margin-top:10px; line-height:1.5;}
 .pk-block .print-row{margin-top:28px;}
 .pk-main{display:block; margin-top:14px; border:1px solid var(--line); background:var(--ink);}
@@ -1257,7 +1261,7 @@
 .pk-main .thumb img{width:100%; height:100%; object-fit:cover;}
 .pk-main .cap{padding:22px 26px 24px;}
 .case-wrap .pk-block:first-of-type{margin-top:40px;}
-@media (max-width:560px){ .pk-pair{gap:8px;} .pk-text{font-size:14px;} }
+@media (max-width:560px){ .pk-six{grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;} .pk-pair{gap:8px;} .pk-text{font-size:14px;} }
 
 .nav{background:#f6f7f9; border-bottom:1px solid rgba(0,0,0,.06);}
 .fold-wrap .ld-more.fold{margin-top:8px;}
@@ -1392,7 +1396,7 @@
     <div class="thumb"><img src="img/wsp_set.jpg" alt="웰니스푼 DELICIOUS POCKET 도시락 6종 실제 생산 제품" loading="lazy"></div>
     <div class="cap">
       <b>패키지·인쇄물 프로젝트</b>
-      <span>웰니스푼 도시락 · 너리싱 과채음료 · 스쿱당 · 소프라움·플럼아이웨어 인쇄물</span>
+      <span>웰니스푼 도시락 · 너리싱 과채음료 · 소프라움·플럼아이웨어 인쇄물</span>
       <p class="case-cta">프로젝트별로 보기 →</p>
     </div>
   </figure>
@@ -4231,31 +4235,24 @@ document.addEventListener('DOMContentLoaded', function(){
       <div class="cover"><img src="img/wsp_set.jpg" alt="웰니스푼 DELICIOUS POCKET 도시락 6종 실제 생산 제품"></div>
       <div class="eyebrow">Case Study&nbsp;· Package &amp; Print</div>
       <h1 class="t-display">패키지·인쇄물 프로젝트</h1>
-      <div class="tags">웰니스푼&nbsp;· 너리싱 과채음료&nbsp;· 스쿱당&nbsp;· 소프라움·플럼아이웨어</div>
+      <div class="tags">웰니스푼&nbsp;· 너리싱 과채음료&nbsp;· 소프라움·플럼아이웨어</div>
     </div>
   <div class="pk-block">
     <div class="pk-head"><span class="pk-no">01</span><span class="pk-period">웰니스푼 · 2020.09 ~ 2020.12</span></div>
     <h3 class="pk-title">자사 식품 브랜드 패키지, 생산·납품까지</h3>
     <p class="pk-text">도시락 6종 띠지 패키지는 폰트 스타일·크기·행간·자간, 레이아웃, 컬러 배치를 정한 디자인 가이드를 직접 만들어 제작사에 전달했습니다. 제작사가 보낸 교정본을 검토해 수정을 지시하고, 샘플 제작부터 생산·납품까지 관리했습니다.</p>
     <ul class="proof-tags pk-tags"><li>패키지 디자인 가이드 · 직접</li><li>교정·생산·납품 관리 · 직접</li><li>최종 제작 파일 · 제작사</li><li>네이밍·로고 · 대행사, 디렉팅 직접</li></ul>
-    <div class="pk-pair"><figure><img src="img/pk_t1.jpg" alt="웰니스푼 띠지 패키지 그린" loading="lazy"><figcaption>알리오올리오밥 & 두부스테이크</figcaption></figure><figure><img src="img/pk_t2.jpg" alt="웰니스푼 띠지 패키지 옐로" loading="lazy"><figcaption>계란볶음밥 & 불고기오믈렛 · 메뉴별 컬러, 메뉴명·원재료 비율·열량·영양성분·조리법</figcaption></figure></div>
+    <div class="pk-six"><figure><img src="img/pk_s1.jpg" alt="웰니스푼 계란볶음밥 & 불고기오믈렛 띠지 패키지" loading="lazy"></figure><figure><img src="img/pk_s2.jpg" alt="웰니스푼 곤드레나물밥 & 불고기오믈렛 띠지 패키지" loading="lazy"></figure><figure><img src="img/pk_s3.jpg" alt="웰니스푼 다섯 가지 나물밥 & 골드오믈렛 띠지 패키지" loading="lazy"></figure><figure><img src="img/pk_s4.jpg" alt="웰니스푼 알리오올리오밥 & 두부스테이크 띠지 패키지" loading="lazy"></figure><figure><img src="img/pk_s5.jpg" alt="웰니스푼 알리오올리오밥 & 매콤 닭가슴살볼 띠지 패키지" loading="lazy"></figure><figure><img src="img/pk_s6.jpg" alt="웰니스푼 햄야채볶음밥 & 두부스테이크 띠지 패키지" loading="lazy"></figure></div>
   </div>
   <div class="pk-block">
     <div class="pk-head"><span class="pk-no">02</span><span class="pk-period">너리싱 과채음료 · 2024.03</span></div>
     <h3 class="pk-title">생산업체 칼선에 맞춘 전면·후면 패키지</h3>
     <p class="pk-text">보정속옷 론칭 전, 너리싱 이름으로 준비한 과채음료의 전면·후면 패키지를 생산업체가 준 칼선에 맞춰 직접 디자인했습니다. 전면에는 원재료 배합 비율을, 후면에는 원재료명·영양정보·보관 방법·섭취 시 주의 사항을 배치했습니다. 생산 과정의 문제로 출시되지는 않았습니다.</p>
     <ul class="proof-tags pk-tags"><li>패키지 디자인 · 직접</li><li>출시되지 않은 디자인</li></ul>
-    <div class="pk-pair"><figure><img src="img/pk_t3.jpg" alt="너리싱 과채음료 전면 패키지" loading="lazy"><figcaption>전면</figcaption></figure><figure><img src="img/pk_t4.jpg" alt="너리싱 과채음료 후면 패키지" loading="lazy"><figcaption>후면</figcaption></figure></div>
+    <div class="pk-pair pk-fit" style="grid-template-columns:892fr 791fr;"><figure><img src="img/pk_t3.jpg" alt="너리싱 과채음료 전면 패키지" loading="lazy"><figcaption>전면</figcaption></figure><figure><img src="img/pk_t4.jpg" alt="너리싱 과채음료 후면 패키지" loading="lazy"><figcaption>후면</figcaption></figure></div>
   </div>
   <div class="pk-block">
-    <div class="pk-head"><span class="pk-no">03</span><span class="pk-period">스쿱당 · 2023.04 ~ 2023.06</span></div>
-    <h3 class="pk-title">브랜드 아이덴티티를 패키지와 굿즈로</h3>
-    <p class="pk-text">영문·한글 로고 심볼과 배리에이션, 5가지 메인 컬러 시스템, 쇼핑백·컵·쿠키 틴·포장지 등 패키지·굿즈 응용을 직접 설계했습니다. 론칭 직전 브랜드 방향이 바뀌어 중단되었지만 결과물은 완성했습니다. <a class="pk-more case-trigger" tabindex="0" role="button" data-case="caseScoopdang">스쿱당 리브랜딩 전체 보기 →</a></p>
-    <ul class="proof-tags pk-tags"><li>로고·컬러 시스템·패키지 응용 · 직접</li><li>콘셉트·스토리 · 기획자와 공동</li><li>미출시</li></ul>
-    <div class="pk-pair"><figure><img src="../assets/a923a192d5ebe2c14060e51fc76ccd3f.jpg" alt="스쿱당 쿠키 틴" loading="lazy"><figcaption>쿠키 틴</figcaption></figure><figure><img src="../assets/c24be77997c0460d9f37e2f7f85df452.jpg" alt="스쿱당 쇼핑백" loading="lazy"><figcaption>쇼핑백</figcaption></figure></div>
-  </div>
-  <div class="pk-block">
-    <div class="pk-head"><span class="pk-no">04</span><span class="pk-period">소프라움 · 플럼아이웨어</span></div>
+    <div class="pk-head"><span class="pk-no">03</span><span class="pk-period">소프라움 · 플럼아이웨어</span></div>
     <h3 class="pk-title">온라인 콘텐츠를 인쇄 규격으로</h3>
     <p class="pk-text">소프라움 침구는 신상품 POP와 쿠폰북을, 플럼아이웨어는 3개 국어 브로슈어를 인쇄 규격에 맞춰 만들었습니다.</p>
     <ul class="proof-tags pk-tags"><li>인쇄물 디자인 · 직접</li></ul>
