@@ -1195,7 +1195,7 @@
 <style>#about .sec-head{margin-bottom:18px;}</style>
 <style>@media (max-width:760px){ .nav{padding:16px 20px; background:#f6f7f9; border-bottom:1px solid rgba(0,0,0,.06);} }</style>
 <style>
-.hs-strip{display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px; margin-top:44px;}
+.hs-strip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:48px;}
 .hs-strip figure{margin:0; min-width:0;}
 .hs-strip img{display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border:1px solid var(--line);}
 .hs-strip figcaption{font-size:11px; color:var(--muted); margin-top:6px; line-height:1.4;}
@@ -1215,7 +1215,7 @@
 .pk-hero{margin:26px 0 0;}
 .pk-hero img{display:block; width:100%; height:auto; border:1px solid var(--line);}
 .pk-flat img{background:#fff;}
-.pk-box img{max-width:620px;}
+.pk-box img{max-width:560px; margin:0 auto; display:block;}
 .pk-hero figcaption, .pk-grid6 figcaption, .pk-brand figcaption{font-size:12px; color:var(--muted); margin-top:8px;}
 .pk-hero figcaption b, .pk-brand figcaption b{color:var(--paper);}
 .pk-grid6{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:12px;}
@@ -1237,11 +1237,23 @@
 .perf-cell dd a{color:var(--gold-bright);}
 .perf-who{font-size:12px; color:var(--muted); margin:16px 0 0; font-family:var(--mono);}
 .story-body p{max-width:760px;}
+.fold-wrap{padding-top:0 !important;}
+.ld-more.fold{margin-top:40px;}
+.ld-more.fold > section, .ld-more.fold > .dw-sec{margin-top:8px;}
+.ld-more.fold > section{padding-left:0; padding-right:0;}
+.work-card .thumb.is-flat{background:#f1ede4;}
+.work-card .thumb.is-flat img{object-fit:contain; padding:18px;}
+.print-row{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start; margin-top:22px;}
+.print-row .oh-gallery{grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:0;}
+.wsp-sian{max-height:520px; overflow:auto; background:#fff;}
+.wsp-sian img{max-width:560px; margin:0 auto;}
+.wsp-sian img{width:100%; height:auto; display:block;}
 @media (max-width:900px){
-  .hs-strip{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hs-strip{grid-template-columns:repeat(2,minmax(0,1fr));}
   .ld-nums{grid-template-columns:repeat(2,minmax(0,1fr));}
   .perf-grid{grid-template-columns:1fr;}
   .pk-brand{grid-template-columns:1fr;}
+  .print-row{grid-template-columns:1fr;}
 }
 @media (max-width:560px){
   .pk-grid6{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -1284,16 +1296,17 @@
   <p class="hero__desc t-body">
     식품, 생활용품, 뷰티, 패션, IT 기기, 건강기능식품까지 카테고리를 가리지 않고 1,000건 이상의 프로젝트에서 제품의 USP와 타깃을 정하고, 촬영 콘셉트부터 상세페이지·광고 소재까지 직접 기획하고 디렉팅해 왔습니다.<br>소재를 내보낸 뒤에는 클릭률과 전환율을 보고 멈출 것과 늘릴 것을 정했고,<br class="br-m"> 모델 섭외가 어렵거나 재촬영이 필요한 컷은 생성형 AI로 만들어 제작 범위를 넓혔습니다.
   </p>
+  <p class="hero__desc t-body" style="margin-top:14px;">
+    비티와이플러스에서는 기획자·디자이너·포토그래퍼 6~8명과 매월 20~30개 프로젝트를 이끌었고, 위메프에서는 약 30인, 5개 파트 규모의 디자인 조직 팀장으로 리뷰와 교육을 운영했습니다.
+  </p>
   <div class="hero__cta">
     <a href="#brand" class="btn btn--solid">디자인 사례 보기</a>
     <a href="#resume" class="btn btn--ghost" data-resume-open>이력서 보기</a>
   </div>
-  <div class="hs-strip" aria-label="대표 작업"><figure><img src="../assets/9531a6e252eeee1d3cd5fb5f301162ee.jpg" alt="너리싱 브랜드 론칭" loading="lazy"><figcaption><b>너리싱</b> 브랜드 론칭</figcaption></figure><figure><img src="img/wsp_set.jpg" alt="웰니스푼 브랜드·패키지" loading="lazy"><figcaption><b>웰니스푼</b> 브랜드·패키지</figcaption></figure><figure><img src="../assets/11c305dc904d56cc21bad427f742338d.jpg" alt="스쿱당 리브랜딩" loading="lazy"><figcaption><b>스쿱당</b> 리브랜딩</figcaption></figure><figure><img src="../assets/595b0c4a503a5430071e98362084fbbd.jpg" alt="어나더브릿지 브랜드 운영" loading="lazy"><figcaption><b>어나더브릿지</b> 브랜드 운영</figcaption></figure><figure><img src="../ohouse/work/img/k05.jpg" alt="센트룸 키비주얼" loading="lazy"><figcaption><b>센트룸</b> 키비주얼</figcaption></figure><figure><img src="../ohouse/work/img/k01.jpg" alt="수피어 키비주얼" loading="lazy"><figcaption><b>수피어</b> 키비주얼</figcaption></figure></div>
 </section>
 
 <section class="r" id="career">
-  <div class="eyebrow eb-sec" style="margin:0 0 14px;">크리에이티브 리더십 · 경력 13년 9개월</div>
-  <div class="ld-nums"><div><b>약 30인</b><span>위메프 패션사업부 디자인 조직 · 5개 파트</span></div><div><b>6~8명</b><span>비티와이플러스 기획자·디자이너·포토그래퍼</span></div><div><b>월 20~30개</b><span>동시에 운영한 프로젝트</span></div><div><b>1,000건+</b><span>와디즈 콘텐츠 제작 총괄</span></div></div>
+  <div class="eyebrow eb-sec" style="margin:0 0 14px;">경력 13년 9개월</div>
   <div class="stats-grid stats-grid--3 career-grid">
     <div class="stat-cell">
       <b>2012 – 2017</b>
@@ -1308,7 +1321,6 @@
       <ul class="proof-tags"><li>상세페이지 기획 · 제작</li><li>센트룸 · 로지텍 · 집꾸미기</li><li>G마켓 G9 신선지구 · 1년 200건+</li><li>기획 · 촬영 · 디자인 · 제작 총괄</li><li>신규 브랜드 론칭 참여</li><li>메타 광고 소재 기획·운영</li><li>Coloso · Kmong 강연</li></ul>
     </div>
   </div>
-  <p class="ld-direct t-body">팀장과 실장을 맡는 동안에도 주요 프로젝트는 직접 기획하고 디자인했습니다.</p>
   <details class="ld-more"><summary>프로젝트 운영과 협업 방식 자세히 보기</summary>
     <p class="t-body">비티와이플러스에서 2017년부터 콘텐츠 디렉터로 디자인 전반을 총괄했고, 2021년부터 2026년까지는 외주 디자인 프로젝트 전체를 맡았습니다.<br>6~8명 규모의 기획자·디자이너·포토그래퍼와 함께 매월 평균 20~30개 프로젝트의 일정을 관리했습니다.</p>
     <div class="ld-flow">
@@ -1340,10 +1352,10 @@
   <div class="sec-head">
     <div class="eyebrow eb-sec">브랜드 개발</div>
     <h2 class="t-title">브랜드를 만들고, 운영해 왔습니다</h2>
-    <p class="t-body" style="margin-top:18px;">브랜드의 방향을 정하고, 이름과 로고, 컬러 시스템, 촬영 방향으로 구체화해 왔습니다.<br>대표 사례는 보정속옷 브랜드 너리싱과 아이웨어 브랜드 어나더브릿지입니다.</p>
+    <p class="t-body" style="margin-top:18px;">브랜드의 방향을 정하고, 이름과 로고, 컬러 시스템, 촬영 방향으로 구체화해 왔습니다.<br>카드를 누르면 브랜드별로 맡은 역할과 과정을 볼 수 있습니다.</p>
   </div>
-  <div class="brand-grid">
-    <figure class="work-card is-wide case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseNourishing">
+  <div class="work-grid fill">
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseNourishing">
       <div class="thumb"><img src="../assets/9531a6e252eeee1d3cd5fb5f301162ee.jpg" alt="너리싱 보정속옷 브랜드 촬영 컷" loading="lazy"></div>
       <div class="cap">
         <b>너리싱 브랜드 론칭</b>
@@ -1352,20 +1364,7 @@
         <p class="case-cta">자세히 보기 →</p>
       </div>
     </figure>
-  </div>
-  <div class="oh-steps">
-    <div><span class="no">01 · 고객 인식</span><h4>보정속옷은 몸을 억압한다는 인식</h4><p>기존 시장의 메시지는 결점을 가리는 데 머물러 있었고, 착용할 때의 통증과 몸을 숨겨야 한다는 위축감이 함께 있었습니다.</p></div>
-    <div><span class="no">02 · 브랜드 가치</span><h4>나를 부정하지 않는 아름다움</h4><p>보정을 결점을 가리는 일이 아니라 일상을 돕는 웰니스 도구로 다시 정의했습니다.<br>Nourish와 진행형 의미를 결합해 <span style="white-space:nowrap">이름을 지었습니다.</span></p></div>
-    <div><span class="no">03 · 디자인 원칙</span><h4>제품의 선과 질감에 집중</h4><p>상세페이지는 Pretendard 한 가지 서체, 아이보리 톤온톤에 다크 올리브 포인트로 정리했습니다.<br>그래픽은 덜어 내고 이미지를 크게 썼습니다.</p></div>
-    <div><span class="no">04 · 적용</span><h4>촬영에서 광고 소재까지</h4><p>같은 방향을 촬영, 상세페이지, 카페24 기반 홈페이지, 월별 메타 광고 소재로 이어 갔고, 후기와 고객 문의를 보며 디자인을 고쳤습니다.</p></div>
-  </div>
-  <ul class="oh-roles" aria-label="너리싱 역할 구분">
-    <li><span>네이밍, 브랜드 스타일 기획</span><em>직접 수행</em></li>
-    <li><span>로고 스타일 기획</span><em>직접 수행</em></li>
-    <li><span>촬영 콘셉트, 모델 선정, 상세페이지, 홈페이지, 광고 소재</span><em>팀과 공동</em></li>
-  </ul>
-  <div class="brand-grid" style="margin-top:64px;">
-    <figure class="work-card is-wide case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseAnotherBridge">
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseAnotherBridge">
       <div class="thumb"><img src="../assets/595b0c4a503a5430071e98362084fbbd.jpg" alt="어나더브릿지 안경 브랜드" loading="lazy"></div>
       <div class="cap">
         <b>어나더브릿지 브랜드 운영</b>
@@ -1375,81 +1374,42 @@
       </div>
     </figure>
   </div>
-  <ul class="oh-roles" aria-label="어나더브릿지 역할 구분">
-    <li><span>카페24 자사몰 레이아웃·스킨 적용, 홈 배너, 제품 썸네일, 상세페이지 (2017–2023)</span><em>직접 수행</em></li>
-    <li><span>공식 홈페이지 배너(쿠폰 발행·신제품·품절 임박·공휴일 배송 지연), 재입고 카카오톡 안내, 배송 동봉 할인 쿠폰 인쇄물</span><em>직접 수행</em></li>
-    <li><span>모델별 메타 광고 소재, 확산용 릴스, 2024 룩북 기획과 촬영 디렉팅</span><em>팀과 공동</em></li>
-  </ul>
 </section>
 
 <section class="work r" id="package">
   <div class="sec-head">
     <div class="eyebrow eb-sec">브랜드·패키지 개발</div>
     <h2 class="t-title">이름과 로고에서 패키지, 생산까지 이어 갔습니다</h2>
-    <p class="t-body" style="margin-top:18px;">직접 디자인한 것, 외주 업체를 디렉팅한 것, 생산까지 관리한 것을 나눠 적었습니다.</p>
+    <p class="t-body" style="margin-top:18px;">직접 디자인한 것, 외주 업체를 디렉팅한 것, 생산까지 관리한 것을 나눠 적었습니다.<br>카드를 누르면 사례별로 맡은 역할과 결과물을 볼 수 있습니다.</p>
   </div>
-
-  <div class="dw-sec" style="margin-top:44px;">
-    <div class="dw-h"><span class="no">웰니스푼 · 2020.09 ~ 2020.12</span><h3>자사 식품 브랜드 개발과 패키지 생산</h3></div>
-    <p class="dw-n">다이어트 도시락 브랜드를 준비하며 네이밍과 로고는 대행사에 맡겼습니다. 1차 네이밍 5안을 받은 뒤 추가 안을 요청했고, 브랜드명 welnispoon과 숟가락·잎을 결합한 오렌지 컬러 로고까지 전 과정을 디렉팅했습니다.<br>도시락 6종 띠지 패키지는 폰트 스타일·크기·행간·자간, 레이아웃, 컬러 배치를 정한 디자인 가이드를 직접 만들어 제작사에 전달했습니다. 메뉴마다 색을 달리하고 메뉴명·원재료 비율·열량·영양성분·조리법의 자리를 정했습니다.<br>제작사가 보낸 교정본을 검토해 수정을 지시하고, 샘플 제작부터 생산·납품까지 관리했습니다.</p>
-    <figure class="pk-hero"><img src="img/wsp_set.jpg" alt="웰니스푼 DELICIOUS POCKET 도시락 6종 실제 생산 제품" loading="lazy"><figcaption><b>실제 생산된 제품</b> · DELICIOUS POCKET 도시락 6종</figcaption></figure>
-    <div class="pk-grid6"><figure><img src="img/wsp_s1.jpg" alt="웰니스푼 계란볶음밥 & 불고기오믈렛 띠지 패키지" loading="lazy"><figcaption>계란볶음밥 & 불고기오믈렛</figcaption></figure><figure><img src="img/wsp_s2.jpg" alt="웰니스푼 곤드레나물밥 & 불고기오믈렛 띠지 패키지" loading="lazy"><figcaption>곤드레나물밥 & 불고기오믈렛</figcaption></figure><figure><img src="img/wsp_s3.jpg" alt="웰니스푼 다섯 가지 나물밥 & 골드오믈렛 띠지 패키지" loading="lazy"><figcaption>다섯 가지 나물밥 & 골드오믈렛</figcaption></figure><figure><img src="img/wsp_s4.jpg" alt="웰니스푼 알리오올리오밥 & 두부스테이크 띠지 패키지" loading="lazy"><figcaption>알리오올리오밥 & 두부스테이크</figcaption></figure><figure><img src="img/wsp_s5.jpg" alt="웰니스푼 알리오올리오밥 & 매콤 닭가슴살볼 띠지 패키지" loading="lazy"><figcaption>알리오올리오밥 & 매콤 닭가슴살볼</figcaption></figure><figure><img src="img/wsp_s6.jpg" alt="웰니스푼 햄야채볶음밥 & 두부스테이크 띠지 패키지" loading="lazy"><figcaption>햄야채볶음밥 & 두부스테이크</figcaption></figure></div>
-    <ul class="oh-roles" aria-label="웰니스푼 역할 구분">
-      <li><span>패키지 디자인 가이드: 폰트 스타일·크기·행간·자간, 레이아웃, 컬러 배치, 정보 위치</span><em>직접 수행</em></li>
-      <li><span>교정본 검토·수정 지시, 샘플 제작·생산·납품 관리</span><em>직접 수행</em></li>
-      <li><span>최종 제작 파일</span><em>제작사</em></li>
-      <li><span>네이밍·로고 제작 (디렉팅은 직접)</span><em>외주 · 대행사</em></li>
-    </ul>
-    <div class="pk-brand">
-      <div>
-        <div class="eyebrow" style="margin:0 0 10px;">네이밍 · 대행사 제안</div>
-        <ul class="proof-tags"><li>WELLEAT</li><li>HELIV</li><li>DELRIFILL</li><li>잇글다</li><li>welnispoon</li><li>추가 요청 안 · Welnis4me</li></ul>
-        <p class="pk-note">welnispoon = Wellness + Spoon</p>
-        <figure class="pk-logo"><img src="img/wsp_logo_sig.jpg" alt="웰니스푼 최종 로고 시그니처" loading="lazy"><figcaption><b>최종 로고</b> · 시그니처 상하·좌우 조합 · 외주</figcaption></figure>
+  <div class="work-grid fill">
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="casePackage">
+      <div class="thumb"><img src="img/pkg_cover.jpg" alt="웰니스푼 도시락 띠지와 너리싱 과채음료 패키지" loading="lazy"></div>
+      <div class="cap">
+        <b>패키지 디자인</b>
+        <span>웰니스푼 도시락 6종 · 너리싱 과채음료</span>
+        <p class="ctx">자사 브랜드의 식품 패키지를 디자인했고, 웰니스푼은 생산·납품까지 관리했습니다.</p>
+        <p class="case-cta">자세히 보기 →</p>
       </div>
-      <figure><div class="wp-scroll" tabindex="0" aria-label="웰니스푼 로고 시안서, 위아래로 스크롤"><img src="img/wsp_logo_sian.jpg" alt="웰니스푼 로고 디자인 시안 두 가지 방향" loading="lazy"></div><figcaption><b>로고 시안</b> · 두 가지 방향 · 외주 (스크롤)</figcaption></figure>
-    </div>
-  </div>
-
-  <div class="dw-sec">
-    <div class="dw-h"><span class="no">너리싱 과채음료 · 2024.03</span><h3>생산업체 칼선에 맞춘 전면·후면 패키지</h3></div>
-    <p class="dw-n">보정속옷 론칭 전, 너리싱 이름으로 준비한 과채음료의 전면·후면 패키지를 생산업체가 준 칼선에 맞춰 직접 디자인했습니다. 전면에는 원재료 배합 비율을, 후면에는 원재료명·영양정보·보관 방법·섭취 시 주의 사항을 배치했습니다. 생산 과정의 문제로 출시되지는 않았습니다.</p>
-    <figure class="pk-hero pk-flat"><img src="img/juice.jpg" alt="너리싱 과채음료 전면·후면 패키지 디자인과 컬러 팔레트" loading="lazy"><figcaption><b>직접 디자인</b> · 전면·후면과 컬러 팔레트 · 출시되지 않은 디자인</figcaption></figure>
-  </div>
-
-  <div class="dw-sec">
-    <div class="dw-h"><span class="no">스쿱당 · 2023.04 ~ 2023.06</span><h3>브랜드 아이덴티티를 패키지와 굿즈로</h3></div>
-
-  <div class="brand-grid" style="margin-top:22px;">
-    <figure class="work-card is-wide case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseScoopdang">
+    </figure>
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseScoopdang">
       <div class="thumb"><img src="../assets/11c305dc904d56cc21bad427f742338d.jpg" alt="스쿱당 리브랜딩" loading="lazy"></div>
       <div class="cap">
         <b>스쿱당 리브랜딩</b>
         <span>로고·심볼 · 컬러 시스템 · 패키지·굿즈 응용</span>
-        <p class="ctx">로고·심볼, 컬러 시스템, 패키지·굿즈 응용 설계를 직접 수행했고, 콘셉트와 스토리는 기획자와 함께 설계했습니다.<br>론칭 직전 브랜드 방향이 바뀌어 중단되었으나 결과물은 완성했습니다.</p>
+        <p class="ctx">론칭 직전 브랜드 방향이 바뀌어 중단되었으나 결과물은 완성했습니다.</p>
         <p class="case-cta">자세히 보기 →</p>
       </div>
     </figure>
-  </div>
-  </div>
-
-  <div class="dw-sec">
-    <div class="dw-h"><span class="no">어나더브릿지 · 2018.01</span><h3>싸바리박스와 명함</h3></div>
-    <p class="dw-n">싸바리박스와 명함은 인쇄업체가 준 칼선에 맞춰 디자인하고, 종이 종류·평량과 코팅·박·형압 같은 후가공을 정해 견적과 사양을 협의했습니다.</p>
-    <figure class="pk-hero pk-flat pk-box"><img src="img/ab_box.jpg" alt="어나더브릿지 싸바리박스 전개도 시안" loading="lazy"><figcaption><b>직접 디자인</b> · 싸바리박스 전개도 시안</figcaption></figure>
-  </div>
-
-  <div class="dw-sec">
-
-    <div class="dw-h"><span class="no">인쇄물</span><h3>리빙과 인쇄물: 온라인에서 오프라인까지</h3></div>
-    <p class="dw-n">집꾸미기 상세페이지 20~30건을 약 1년 반 동안 디자인했습니다.<br>소프라움 침구는 신상품 POP와 쿠폰북을, 플럼아이웨어는 3개 국어 브로슈어를 인쇄 규격에 맞춰 만들었습니다.</p>
-    <div class="oh-gallery">
-      <figure><img src="../ohouse/work/img/pop01.jpg" alt="소프라움 침구 신상품 POP" loading="lazy"><figcaption><b>소프라움</b> · 신상품 POP</figcaption></figure>
-      <figure><img src="../ohouse/work/img/c01.jpg" alt="소프라움 3단 접지 쿠폰북" loading="lazy"><figcaption><b>소프라움</b> · 3단 접지 쿠폰북</figcaption></figure>
-    </div>
-    <div class="dw-print" style="margin-top:22px;">
-      <div class="dw-slider dw-slider-print" data-pages="pl01,pl02,pl03,pl04,pl05,pl06,pl07,pl08,pl09,pl10,pl11,pl12,pl13,pl14,pl15,pl16,pl17,pl18,pl19,pl20" data-name="플럼아이웨어 3개 국어 브로슈어"><div class="sl-stage" tabindex="0" aria-label="플럼아이웨어 3개 국어 브로슈어"><img src="../ohouse/work/img/pl01.jpg" alt="플럼아이웨어 3개 국어 브로슈어 1쪽"></div><div class="sl-bar"><button type="button" class="sl-prev" aria-label="이전 쪽">‹</button><span class="sl-count"></span><button type="button" class="sl-next" aria-label="다음 쪽">›</button><button type="button" class="sl-play" aria-label="자동 재생 일시정지">❚❚</button><span class="sl-label">플럼아이웨어 · 3개 국어 브로슈어 20쪽</span></div></div>
-    </div>
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="casePrint">
+      <div class="thumb"><img src="../ohouse/work/img/pop01.jpg" alt="소프라움 침구 신상품 POP" loading="lazy"></div>
+      <div class="cap">
+        <b>인쇄물</b>
+        <span>소프라움 POP·쿠폰북 · 플럼아이웨어 브로슈어</span>
+        <p class="ctx">소프라움 침구는 신상품 POP와 쿠폰북을, 플럼아이웨어는 3개 국어 브로슈어를 인쇄 규격에 맞춰 만들었습니다.</p>
+        <p class="case-cta">자세히 보기 →</p>
+      </div>
+    </figure>
   </div>
 </section>
 
@@ -1814,6 +1774,7 @@
       </figure>
     </div>
   </div>
+  <details class="ld-more fold"><summary>조직 안에서 기준을 나눈 방법 자세히 보기 · 위메프 리뷰 구조와 디자이너 교육</summary>
   <div class="dw-sec">
     <div class="dw-h"><span class="no">위메프 · 2014 ~ 2017</span><h3>약 30인 조직에서, 품질을 맞추는 구조를 만들었습니다</h3></div>
     <p class="dw-n">위메프 패션사업부 디자인팀 팀장으로 5개 파트, 파트장 5명, 파트원 약 25명의 조직을 맡았습니다.<br>인원을 관리하는 것보다, 좋은 결과물이 반복해서 나오는 구조를 만드는 데 집중했습니다.</p>
@@ -1840,6 +1801,7 @@
     </div>
   </div>
 </div>
+  </details>
 </section>
 
 <section class="sub r" id="speaking">
@@ -1919,28 +1881,6 @@
   </div>
 </section>
 
-<section class="sub stats r tight" id="stats">
-  <div class="proof-grid">
-    <div class="proof-cell">
-      <div class="no">01</div>
-      <h3>처음 보는 사람이 구매를 결정할 이유를 설계합니다</h3>
-      <p>신제품을 처음 선보이는 자리에는 인지도도 후기도 없습니다.<br>구매를 결정하는 순간의 심리에서 거꾸로 설계해, 오픈 직후 구매가 몰리는 구조를 팀과 함께 <span style="white-space:nowrap">만들어 왔습니다.</span></p>
-      <ul class="proof-tags"><li>오픈 첫날 1억 · 4주 3억 달성</li><li>단일 프로젝트 1억+ 다수</li></ul>
-    </div>
-    <div class="proof-cell">
-      <div class="no">02</div>
-      <h3>IP와 팬덤이 반응하는 언어를 압니다</h3>
-      <p>라이선스사의 까다로운 검수를 통과하면서도, 마니아가 "이 제품의 가장 큰 매력"을 스스로 공감하게 만드는 콘텐츠를 기획해 왔습니다.<br>팬이 무엇에 반응하는지부터 확인하고, 그들이 공감하는 가치관을 결과물에 <span style="white-space:nowrap">그대로 옮깁니다.</span></p>
-      <ul class="proof-tags"><li>리그 오브 레전드</li><li>드래곤볼Z</li><li>플레이모빌</li><li>포켓몬스터</li><li>심슨</li></ul>
-    </div>
-    <div class="proof-cell">
-      <div class="no">03</div>
-      <h3>한 채널에 갇히지 않고, 하나의 기획을 넓혀 갑니다</h3>
-      <p>하나의 기획을 상세페이지, 광고 소재, 영상, SNS 콘텐츠로 확장해 왔고, 최근에는 AI 도구로 시안과 영상을 직접 구현합니다.</p>
-      <ul class="proof-tags"><li>크라우드펀딩</li><li>메타 광고 소재 기획·운영</li><li>옥외광고·행사 상영 영상</li><li>AI 모델 컷 · 릴스</li><li>검색·AI 유입을 고려한 콘텐츠 설계</li></ul>
-    </div>
-  </div>
-</section>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="pg-coin" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><circle cx="10" cy="10" r="5.2" fill="none" stroke="#fff" stroke-width="1.6" opacity=".7"/></symbol>
   <symbol id="pg-ad" viewBox="0 0 16 22"><rect x="1" y="1" width="14" height="20" rx="2.5"/><path d="M6 7.2v7.6l6-3.8z" fill="#fff" opacity=".85"/></symbol>
@@ -2083,6 +2023,7 @@ document.addEventListener('DOMContentLoaded', function(){
 </div>
 
 
+<div class="r fold-wrap"><details class="ld-more fold"><summary>광고 운영 단계별 데이터 자세히 보기 · ROAS 773% 사례</summary>
 <section class="sub r lt-ads" id="ads">
   <div class="sec-head">
     <div class="eyebrow eb-sec">데이터로 판단</div>
@@ -2229,6 +2170,30 @@ document.addEventListener('DOMContentLoaded', function(){
 </details>
 </div>
 </section>
+<section class="sub stats r tight" id="stats">
+  <div class="proof-grid">
+    <div class="proof-cell">
+      <div class="no">01</div>
+      <h3>처음 보는 사람이 구매를 결정할 이유를 설계합니다</h3>
+      <p>신제품을 처음 선보이는 자리에는 인지도도 후기도 없습니다.<br>구매를 결정하는 순간의 심리에서 거꾸로 설계해, 오픈 직후 구매가 몰리는 구조를 팀과 함께 <span style="white-space:nowrap">만들어 왔습니다.</span></p>
+      <ul class="proof-tags"><li>오픈 첫날 1억 · 4주 3억 달성</li><li>단일 프로젝트 1억+ 다수</li></ul>
+    </div>
+    <div class="proof-cell">
+      <div class="no">02</div>
+      <h3>IP와 팬덤이 반응하는 언어를 압니다</h3>
+      <p>라이선스사의 까다로운 검수를 통과하면서도, 마니아가 "이 제품의 가장 큰 매력"을 스스로 공감하게 만드는 콘텐츠를 기획해 왔습니다.<br>팬이 무엇에 반응하는지부터 확인하고, 그들이 공감하는 가치관을 결과물에 <span style="white-space:nowrap">그대로 옮깁니다.</span></p>
+      <ul class="proof-tags"><li>리그 오브 레전드</li><li>드래곤볼Z</li><li>플레이모빌</li><li>포켓몬스터</li><li>심슨</li></ul>
+    </div>
+    <div class="proof-cell">
+      <div class="no">03</div>
+      <h3>한 채널에 갇히지 않고, 하나의 기획을 넓혀 갑니다</h3>
+      <p>하나의 기획을 상세페이지, 광고 소재, 영상, SNS 콘텐츠로 확장해 왔고, 최근에는 AI 도구로 시안과 영상을 직접 구현합니다.</p>
+      <ul class="proof-tags"><li>크라우드펀딩</li><li>메타 광고 소재 기획·운영</li><li>옥외광고·행사 상영 영상</li><li>AI 모델 컷 · 릴스</li><li>검색·AI 유입을 고려한 콘텐츠 설계</li></ul>
+    </div>
+  </div>
+</section>
+</details></div>
+
 
 <section class="work r" id="shoot">
   <div class="sh-band">
@@ -2374,6 +2339,7 @@ document.addEventListener('DOMContentLoaded', function(){
   </div>
 </section>
 
+<div class="r fold-wrap"><details class="ld-more fold"><summary>AI를 기획 단계에서 쓴 방법 자세히 보기</summary>
 <section class="sub ai r" id="ai-strategy">
   <div class="sec-head">
     <div class="eyebrow eb-sec">AI 기획·리서치</div>
@@ -2459,22 +2425,12 @@ document.addEventListener('DOMContentLoaded', function(){
     </div>
   </div>
 </section>
-
-<section class="r" id="story">
-  <div class="sec-head">
-    <div class="eyebrow eb-sec">저의 이야기</div>
-    <h2 class="t-title">직접 만들면서, 함께 목표를 이룹니다</h2>
-  </div>
-  <div class="bx-body t-body story-body">
-    <p>비티와이플러스에서 조직 운영과 프로젝트 총괄을 맡으면서도 직접 기획하고 디자인하는 일을 병행했습니다. 새로운 상품을 이해하고, 이를 어떻게 표현할지 고민하며, 직접 만든 결과물이 성과로 이어지는 과정은 여전히 제가 가장 흥미를 느끼는 일입니다.</p>
-    <p>제가 잘하는 일을 통해 동료들과 함께 목표를 달성하는 것은 오랫동안 중요하게 생각해 온 가치입니다. 자신의 업무가 끝났더라도 다른 구성원이 어떤 부분에서 어려움을 겪고 있는지 확인하고, 서로 도움을 주며 함께 목표를 달성하는 조직에서 일하는 것을 좋아합니다.</p>
-    <p>에이전시에서는 정해진 기간 안에 최선의 결과를 만들어 내는 것이 중요했다면, 인하우스에서는 제품이 고객을 만나기까지 수없이 고민하고 시도하며, 고객의 반응을 바탕으로 개선해 나가는 과정까지 함께할 수 있다고 생각합니다.</p>
-  </div>
-</section>
+</details></div>
 
 
 <section class="contact r" id="closing">
-  <div class="contact-links" style="margin-top:0;">
+  <p class="bx-final">AI를 활용해 만들 수 있는 범위를 넓히고,<br>무엇을 말할지는 <span style="white-space:nowrap">고객의 구매 이유에서</span> <span style="white-space:nowrap">찾습니다.</span></p>
+  <div class="contact-links" style="margin-top:36px;">
     <a href="#resume" class="btn btn--solid" data-resume-open>이력서 보기</a>
   </div>
 </section>
@@ -3094,8 +3050,19 @@ document.addEventListener('DOMContentLoaded', function(){
       </div>
     </div>
     <div class="case-sec">
+      <div class="eyebrow">브랜드 방향</div>
+      <div class="oh-steps">
+    <div><span class="no">01 · 고객 인식</span><h4>보정속옷은 몸을 억압한다는 인식</h4><p>기존 시장의 메시지는 결점을 가리는 데 머물러 있었고, 착용할 때의 통증과 몸을 숨겨야 한다는 위축감이 함께 있었습니다.</p></div>
+    <div><span class="no">02 · 브랜드 가치</span><h4>나를 부정하지 않는 아름다움</h4><p>보정을 결점을 가리는 일이 아니라 일상을 돕는 웰니스 도구로 다시 정의했습니다.<br>Nourish와 진행형 의미를 결합해 <span style="white-space:nowrap">이름을 지었습니다.</span></p></div>
+    <div><span class="no">03 · 디자인 원칙</span><h4>제품의 선과 질감에 집중</h4><p>상세페이지는 Pretendard 한 가지 서체, 아이보리 톤온톤에 다크 올리브 포인트로 정리했습니다.<br>그래픽은 덜어 내고 이미지를 크게 썼습니다.</p></div>
+    <div><span class="no">04 · 적용</span><h4>촬영에서 광고 소재까지</h4><p>같은 방향을 촬영, 상세페이지, 카페24 기반 홈페이지, 월별 메타 광고 소재로 이어 갔고, 후기와 고객 문의를 보며 디자인을 고쳤습니다.</p></div>
+  </div>
+    </div>
+    <div class="case-sec">
       <div class="eyebrow">기여도 (What I Did)</div>
       <div class="case-contrib">
+        <div class="case-contrib-row"><div class="area">자사몰</div><div class="detail">카페24 자사몰 레이아웃·스킨 적용, 홈 배너, 제품 썸네일, 상세페이지 (2017–2023)</div><div class="badge">직접 수행</div></div>
+        <div class="case-contrib-row"><div class="area">고객 안내</div><div class="detail">공식 홈페이지 배너(쿠폰 발행·신제품·품절 임박·공휴일 배송 지연), 재입고 카카오톡 안내, 배송 동봉 할인 쿠폰 인쇄물</div><div class="badge">직접 수행</div></div>
         <div class="case-contrib-row"><div class="area">광고 소재</div><div class="detail"><span style="white-space:nowrap">요크·토카·카로</span> 모델별 메타 광고 <span style="white-space:nowrap">이미지·영상</span> 소재를 팀과 함께 <span style="white-space:nowrap">시즌·프로모션에</span> 맞춰 <span style="white-space:nowrap">기획·제작</span></div><div class="badge">공동 작업</div></div>
         <div class="case-contrib-row"><div class="area">연출 컷 촬영</div><div class="detail">광고와 릴스에 함께 쓰는 안경 연출 컷 촬영을 팀과 함께 기획</div><div class="badge">공동 작업</div></div>
         <div class="case-contrib-row"><div class="area">릴스</div><div class="detail">브랜드를 알리기 위한 확산용 숏폼 릴스를 팀과 함께 <span style="white-space:nowrap">기획·제작</span></div><div class="badge">공동 작업</div></div>
@@ -4239,6 +4206,66 @@ document.addEventListener('DOMContentLoaded', function(){
   </div>
 </div>
 
+<div class="case-page" id="casePackage">
+  <div class="case-topbar">
+    <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
+    <button class="close" data-case-close aria-label="닫기">✕</button>
+  </div>
+  <div class="case-wrap">
+    <div class="case-hero">
+      <div class="cover"><img src="img/wsp_set.jpg" alt="웰니스푼 DELICIOUS POCKET 도시락 6종 실제 생산 제품"></div>
+      <div class="eyebrow">Case Study&nbsp;· Package Design</div>
+      <h1 class="t-display">패키지 디자인</h1>
+      <div class="tags">웰니스푼 도시락 6종&nbsp;· 너리싱 과채음료&nbsp;· 자사 브랜드</div>
+    </div>
+    <div class="case-sec">
+      <div class="eyebrow">웰니스푼 · 2020.09 ~ 2020.12 · 생산·납품 완료</div>
+      <div class="case-contrib">
+        <div class="case-contrib-row"><div class="area">패키지 디자인 가이드</div><div class="detail">폰트 스타일·크기·행간·자간, 레이아웃, 컬러 배치, 메뉴명·원재료 비율·열량·영양성분·조리법의 위치</div><div class="badge">직접 수행</div></div>
+        <div class="case-contrib-row"><div class="area">교정·생산 관리</div><div class="detail">제작사 교정본 검토·수정 지시, 샘플 제작·생산·납품 관리</div><div class="badge">직접 수행</div></div>
+        <div class="case-contrib-row"><div class="area">최종 제작 파일</div><div class="detail">디자인 가이드를 바탕으로 제작사가 작업</div><div class="badge">외주 제작사</div></div>
+        <div class="case-contrib-row"><div class="area">네이밍·로고</div><div class="detail">대행사가 제작, 전 과정 디렉팅</div><div class="badge">외주 제작사</div></div>
+      </div>
+      <div class="case-tiles cols-3" style="margin-top:24px;"><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s1.jpg" alt="웰니스푼 계란볶음밥 & 불고기오믈렛 띠지 패키지" loading="lazy"></div><figcaption>계란볶음밥 & 불고기오믈렛</figcaption></figure><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s2.jpg" alt="웰니스푼 곤드레나물밥 & 불고기오믈렛 띠지 패키지" loading="lazy"></div><figcaption>곤드레나물밥 & 불고기오믈렛</figcaption></figure><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s3.jpg" alt="웰니스푼 다섯 가지 나물밥 & 골드오믈렛 띠지 패키지" loading="lazy"></div><figcaption>다섯 가지 나물밥 & 골드오믈렛</figcaption></figure><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s4.jpg" alt="웰니스푼 알리오올리오밥 & 두부스테이크 띠지 패키지" loading="lazy"></div><figcaption>알리오올리오밥 & 두부스테이크</figcaption></figure><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s5.jpg" alt="웰니스푼 알리오올리오밥 & 매콤 닭가슴살볼 띠지 패키지" loading="lazy"></div><figcaption>알리오올리오밥 & 매콤 닭가슴살볼</figcaption></figure><figure class="case-tile is-contain"><div class="ph"><img src="img/wsp_s6.jpg" alt="웰니스푼 햄야채볶음밥 & 두부스테이크 띠지 패키지" loading="lazy"></div><figcaption>햄야채볶음밥 & 두부스테이크</figcaption></figure></div>
+      <figure class="case-tile is-plain" style="margin-top:16px;"><div class="ph"><img src="img/wsp_logo_sig.jpg" alt="웰니스푼 최종 로고 시그니처" loading="lazy"></div><figcaption>최종 로고&nbsp;· 외주</figcaption></figure>
+    </div>
+    <div class="case-sec">
+      <div class="eyebrow">너리싱 과채음료 · 2024.03 · 출시되지 않은 디자인</div>
+      <div class="case-contrib">
+        <div class="case-contrib-row"><div class="area">패키지 디자인</div><div class="detail">생산업체가 준 칼선에 맞춘 전면·후면 디자인, 컬러와 그래픽, 제품 정보 배치</div><div class="badge">직접 수행</div></div>
+      </div>
+      <figure class="case-tile is-plain" style="margin-top:24px;"><div class="ph"><img src="img/juice_result.jpg" alt="너리싱 과채음료 전면·후면 패키지" loading="lazy"></div><figcaption>전면·후면</figcaption></figure>
+    </div>
+  </div>
+</div>
+<div class="case-page" id="casePrint">
+  <div class="case-topbar">
+    <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
+    <button class="close" data-case-close aria-label="닫기">✕</button>
+  </div>
+  <div class="case-wrap">
+    <div class="case-hero">
+      <div class="cover is-art"><img src="../ohouse/work/img/pop01.jpg" alt="소프라움 침구 신상품 POP"></div>
+      <div class="eyebrow">Case Study&nbsp;· Print</div>
+      <h1 class="t-display">인쇄물</h1>
+      <div class="tags">신상품 POP&nbsp;· 3단 접지 쿠폰북&nbsp;· 3개 국어 브로슈어</div>
+    </div>
+    <div class="case-sec">
+
+    <div class="dw-h"><span class="no">인쇄물</span><h3>리빙과 인쇄물: 온라인에서 오프라인까지</h3></div>
+    <p class="dw-n">집꾸미기 상세페이지 20~30건을 약 1년 반 동안 디자인했습니다.<br>소프라움 침구는 신상품 POP와 쿠폰북을, 플럼아이웨어는 3개 국어 브로슈어를 인쇄 규격에 맞춰 만들었습니다.</p>
+    <div class="print-row">
+      <div class="oh-gallery">
+      <figure><img src="../ohouse/work/img/pop01.jpg" alt="소프라움 침구 신상품 POP" loading="lazy"><figcaption><b>소프라움</b> · 신상품 POP</figcaption></figure>
+      <figure><img src="../ohouse/work/img/c01.jpg" alt="소프라움 3단 접지 쿠폰북" loading="lazy"><figcaption><b>소프라움</b> · 3단 접지 쿠폰북</figcaption></figure>
+    </div>
+      <div class="dw-print">
+      <div class="dw-slider dw-slider-print" data-pages="pl01,pl02,pl03,pl04,pl05,pl06,pl07,pl08,pl09,pl10,pl11,pl12,pl13,pl14,pl15,pl16,pl17,pl18,pl19,pl20" data-name="플럼아이웨어 3개 국어 브로슈어"><div class="sl-stage" tabindex="0" aria-label="플럼아이웨어 3개 국어 브로슈어"><img src="../ohouse/work/img/pl01.jpg" alt="플럼아이웨어 3개 국어 브로슈어 1쪽"></div><div class="sl-bar"><button type="button" class="sl-prev" aria-label="이전 쪽">‹</button><span class="sl-count"></span><button type="button" class="sl-next" aria-label="다음 쪽">›</button><button type="button" class="sl-play" aria-label="자동 재생 일시정지">❚❚</button><span class="sl-label">플럼아이웨어 · 3개 국어 브로슈어 20쪽</span></div></div>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
 <div class="case-page" id="caseScoopdang">
   <div class="case-topbar">
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
