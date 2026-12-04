@@ -1194,6 +1194,13 @@
 </style>
 <style>#about .sec-head{margin-bottom:18px;}</style>
 <style>@media (max-width:760px){ .nav{padding:16px 20px; background:#f6f7f9; border-bottom:1px solid rgba(0,0,0,.06);} }</style>
+<style>
+.bl-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin-top:14px; background:var(--line); border:1px solid var(--line);}
+.bl-grid > .work-card{background:var(--ink); min-width:0;}
+.bl-grid > .work-card .thumb{aspect-ratio:4/3;}
+@media (max-width:900px){ .bl-grid{grid-template-columns:1fr;} }
+</style>
+<style>@media (min-width:761px){ #direct-guide .dw-edu{align-items:stretch;} #direct-guide .dw-roll{position:relative; margin:0;} #direct-guide .roll-win{position:absolute; inset:0; height:auto;} #direct-guide .dw-roll figcaption{position:absolute; top:100%; left:0; right:0;} }</style>
 </head>
 <body>
 
@@ -1640,11 +1647,11 @@
 <section class="work r" id="brand">
   <div class="sec-head">
     <div class="eyebrow eb-sec">브랜드</div>
-    <h2 class="t-title">신규 브랜드를 처음부터 만들었습니다</h2>
-    <p class="t-body" style="margin-top:18px;">브랜드의 방향을 정하고, 이름과 로고, 컬러 시스템, 촬영 방향으로 구체화해 왔습니다.<br>대표 사례는 보정속옷 브랜드 너리싱과 디저트 브랜드 스쿱당입니다.</p>
+    <h2 class="t-title">브랜드를 만들고, 운영해 왔습니다</h2>
+    <p class="t-body" style="margin-top:18px;">브랜드의 방향을 정하고, 이름과 로고, 컬러 시스템, 촬영 방향으로 구체화해 왔습니다.<br>카드를 누르면 브랜드별로 맡은 역할과 과정을 볼 수 있습니다.</p>
   </div>
-  <div class="brand-grid">
-    <figure class="work-card is-wide case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseNourishing">
+  <div class="bl-grid">
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseNourishing">
       <div class="thumb"><img src="../assets/9531a6e252eeee1d3cd5fb5f301162ee.jpg" alt="너리싱 보정속옷 브랜드 촬영 컷" loading="lazy"></div>
       <div class="cap">
         <b>너리싱 브랜드 론칭</b>
@@ -1653,20 +1660,16 @@
         <p class="case-cta">자세히 보기 →</p>
       </div>
     </figure>
-  </div>
-  <div class="oh-steps">
-    <div><span class="no">01 · 고객 인식</span><h4>보정속옷은 몸을 억압한다는 인식</h4><p>기존 시장의 메시지는 결점을 가리는 데 머물러 있었고, 착용할 때의 통증과 몸을 숨겨야 한다는 위축감이 함께 있었습니다.</p></div>
-    <div><span class="no">02 · 브랜드 가치</span><h4>나를 부정하지 않는 아름다움</h4><p>보정을 결점을 가리는 일이 아니라 일상을 돕는 웰니스 도구로 다시 정의했습니다.<br>Nourish와 진행형 의미를 결합해 <span style="white-space:nowrap">이름을 지었습니다.</span></p></div>
-    <div><span class="no">03 · 디자인 원칙</span><h4>제품의 선과 질감에 집중</h4><p>상세페이지는 Pretendard 한 가지 서체, 아이보리 톤온톤에 다크 올리브 포인트로 정리했습니다.<br>그래픽은 덜어 내고 이미지를 크게 썼습니다.</p></div>
-    <div><span class="no">04 · 적용</span><h4>촬영에서 광고 소재까지</h4><p>같은 방향을 촬영, 상세페이지, 카페24 기반 홈페이지, 월별 메타 광고 소재로 이어 갔고, 후기와 고객 문의를 보며 디자인을 고쳤습니다.</p></div>
-  </div>
-  <ul class="oh-roles" aria-label="너리싱 역할 구분">
-    <li><span>네이밍, 브랜드 스타일 기획</span><em>직접 수행</em></li>
-    <li><span>로고 스타일 기획</span><em>직접 수행</em></li>
-    <li><span>촬영 콘셉트, 모델 선정, 상세페이지, 홈페이지, 광고 소재</span><em>팀과 공동</em></li>
-  </ul>
-  <div class="brand-grid" style="margin-top:64px;">
-    <figure class="work-card is-wide case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseScoopdang">
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseAnotherBridge">
+      <div class="thumb"><img src="../assets/595b0c4a503a5430071e98362084fbbd.jpg" alt="어나더브릿지 안경 브랜드" loading="lazy"></div>
+      <div class="cap">
+        <b>어나더브릿지 브랜드 운영</b>
+        <span>자사몰 · 메타 광고 소재 · 릴스 · 룩북 · 고객 안내</span>
+        <p class="ctx">광고는 구매 이유를, 릴스는 알려질 계기를, 룩북은 브랜드의 톤을 맡는 구조로 운영했습니다.</p>
+        <p class="case-cta">자세히 보기 →</p>
+      </div>
+    </figure>
+    <figure class="work-card case-trigger" tabindex="0" role="button" aria-haspopup="dialog" data-case="caseScoopdang">
       <div class="thumb"><img src="../assets/11c305dc904d56cc21bad427f742338d.jpg" alt="스쿱당 리브랜딩" loading="lazy"></div>
       <div class="cap">
         <b>스쿱당 리브랜딩</b>
@@ -2830,6 +2833,15 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">론칭 후 개선</div><div class="detail">구매 후기와 고객센터 문의 내용을 검토해 팀과 함께 디자인을 수정</div><div class="badge">공동 작업</div></div>
         <div class="case-contrib-row"><div class="area">AI <span style="white-space:nowrap">영상·컷</span> 아이디어</div><div class="detail">하객룩, 출산 후 여성 등 소구 아이디어 제안 (제작은 팀원이 진행)</div><div class="badge">공동 작업</div></div>
       </div>
+    </div>
+    <div class="case-sec">
+      <div class="eyebrow">브랜드 방향</div>
+      <div class="oh-steps">
+    <div><span class="no">01 · 고객 인식</span><h4>보정속옷은 몸을 억압한다는 인식</h4><p>기존 시장의 메시지는 결점을 가리는 데 머물러 있었고, 착용할 때의 통증과 몸을 숨겨야 한다는 위축감이 함께 있었습니다.</p></div>
+    <div><span class="no">02 · 브랜드 가치</span><h4>나를 부정하지 않는 아름다움</h4><p>보정을 결점을 가리는 일이 아니라 일상을 돕는 웰니스 도구로 다시 정의했습니다.<br>Nourish와 진행형 의미를 결합해 <span style="white-space:nowrap">이름을 지었습니다.</span></p></div>
+    <div><span class="no">03 · 디자인 원칙</span><h4>제품의 선과 질감에 집중</h4><p>상세페이지는 Pretendard 한 가지 서체, 아이보리 톤온톤에 다크 올리브 포인트로 정리했습니다.<br>그래픽은 덜어 내고 이미지를 크게 썼습니다.</p></div>
+    <div><span class="no">04 · 적용</span><h4>촬영에서 광고 소재까지</h4><p>같은 방향을 촬영, 상세페이지, 카페24 기반 홈페이지, 월별 메타 광고 소재로 이어 갔고, 후기와 고객 문의를 보며 디자인을 고쳤습니다.</p></div>
+  </div>
     </div>
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
