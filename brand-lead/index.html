@@ -1226,6 +1226,7 @@
 .cs2-vis{margin:0 0 8px;}
 .cs2-vis > .case-tiles, .cs2-vis > .case-gallery, .cs2-vis > figure{margin-top:0 !important;}
 .cs2-vis + .cs2-vis{margin-top:14px;}
+.cs2-page + .cs2-vis{margin-top:24px;}
 .cs2-vis img, .cs2-vis video{max-width:100%;}
 @media (max-width:760px){ .cs2-vis{padding:0 20px;} }
 </style>
@@ -1235,6 +1236,14 @@
 .career-grid .proof-tags li + li::before{content:none;}
 .career-grid .proof-tags li::after{content:""; position:absolute; left:0; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--gold-bright, #d4382c);}
 @media (max-width:760px){ .career-grid .proof-tags{grid-template-columns:1fr; gap:8px;} }
+</style>
+<style>
+.case-gallery.is-roll{overflow:hidden; padding-bottom:0;}
+.case-gallery.is-roll .roll-track{display:flex; gap:14px; width:max-content; animation:galRoll var(--dur,40s) linear infinite;}
+.case-gallery.is-roll:hover .roll-track{animation-play-state:paused;}
+@keyframes galRoll{to{transform:translateX(calc(-50% - 7px));}}
+@media (prefers-reduced-motion: reduce){ .case-gallery.is-roll .roll-track{animation:none;} .case-gallery.is-roll{overflow-x:auto;} }
+@media (max-width:760px){ .case-gallery figure{height:340px;} }
 </style>
 <style>
 .hs-strip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:48px;}
@@ -2796,7 +2805,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
     <button class="close" data-case-close aria-label="닫기">✕</button>
   </div>
-  <div class="case-wrap">
+  <div class="case-wrap cs2"><div class="cs2-scope"><b>레노바 × 포켓몬스터</b><span>스토리 기획 · 촬영 기획 · 디자인 기획 — 모두 직접 수행</span></div><div class="cs2-left">
     <div class="case-hero">
       <div class="cover is-portrait"><img src="../assets/561c826452911371367c45033decb4b6.jpg" alt="레노바 포켓몬 에디션 화장지 촬영 연출 컷"></div>
       <div class="eyebrow">Case Study&nbsp;· Portfolio</div>
@@ -2816,11 +2825,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">디자인 기획</div><div class="detail">라이선스 검수 기준을 고려해 디자인 요소는 덜고 촬영물이 임팩트를 만드는 상세페이지 구성</div><div class="badge">직접 수행</div></div>
       </div>
     </div>
-    <div class="case-sec dpg-sec">
-      <div class="eyebrow">상세페이지 (Detail Page)</div>
-      <div class="dpg-hint">옆으로 넘기고, 각 화면은 위아래로 스크롤해 보세요 →</div>
-      <div class="dpg-strip"><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePokemon_1_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_1_2.jpg" width="600" height="2179" alt="레노바 × 포켓몬스터 상세페이지 1" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 01 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePokemon_2_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_2_2.jpg" width="600" height="1593" alt="레노바 × 포켓몬스터 상세페이지 2" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 02 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePokemon_3_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_3_2.jpg" width="600" height="1598" alt="레노바 × 포켓몬스터 상세페이지 3" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 03 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePokemon_4_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_4_2.jpg" width="600" height="2150" alt="레노바 × 포켓몬스터 상세페이지 4" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 04 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePokemon_5_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_5_2.jpg" width="600" height="1723" alt="레노바 × 포켓몬스터 상세페이지 5" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 05 / 05 ↕ 스크롤</figcaption></figure></div>
-    </div>
+    
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
 
@@ -2837,10 +2842,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-flow-row">
           <div class="lab"><span>02</span>해결</div>
           <div class="txt">
-            <p class="t-body">디자인 요소를 늘리는 대신 <b>촬영물에서 임팩트</b>를 만드는 쪽으로 방향을 잡았습니다. 평소 포켓몬을 좋아해 모아 온 소품이 많아, 몬스터볼과 카드, 굿즈를 직접 가져와 노란 배경 위에 <b>팬이 책상 위에 펼쳐놓은 듯한 장면</b>으로 연출했습니다. 제품마다 가진 유니크함이 아이에게 재미를 줄 거라 생각해, 아이가 좋아하는 모습을 상상하며 살 수 있도록 직관적인 비주얼로 접근했습니다.</p>            <p class="t-body">상세페이지는 30주년의 의미를 앞세운 도입부에서 시작해, 한눈에 보이는 제품 구성과 포켓몬별 소장 포인트로 이어지게 설계했습니다. 소품 대부분을 직접 제공한 덕분에 업체가 촬영을 준비하는 부담도 크게 줄었습니다.</p>            <div class="case-ba-block">
-              <div class="case-ba-title">상세페이지 영상 컷</div>
-              <div class="case-ba" style="grid-template-columns:minmax(0,300px);"><figure><video src="../assets/639052ca5ce03189943bc8985cd71221.mp4" autoplay loop muted playsinline style="aspect-ratio:9/16;"></video></figure></div>
-            </div>
+            <p class="t-body">디자인 요소를 늘리는 대신 <b>촬영물에서 임팩트</b>를 만드는 쪽으로 방향을 잡았습니다. 평소 포켓몬을 좋아해 모아 온 소품이 많아, 몬스터볼과 카드, 굿즈를 직접 가져와 노란 배경 위에 <b>팬이 책상 위에 펼쳐놓은 듯한 장면</b>으로 연출했습니다. 제품마다 가진 유니크함이 아이에게 재미를 줄 거라 생각해, 아이가 좋아하는 모습을 상상하며 살 수 있도록 직관적인 비주얼로 접근했습니다.</p>            <p class="t-body">상세페이지는 30주년의 의미를 앞세운 도입부에서 시작해, 한눈에 보이는 제품 구성과 포켓몬별 소장 포인트로 이어지게 설계했습니다. 소품 대부분을 직접 제공한 덕분에 업체가 촬영을 준비하는 부담도 크게 줄었습니다.</p>            
           </div>
         </div>
       </div>
@@ -2858,7 +2860,10 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/casePokemon_1_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_1_2.jpg" width="600" height="2179" alt="레노바 × 포켓몬스터 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePokemon_2_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_2_2.jpg" width="600" height="1593" alt="레노바 × 포켓몬스터 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePokemon_3_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_3_2.jpg" width="600" height="1598" alt="레노바 × 포켓몬스터 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePokemon_4_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_4_2.jpg" width="600" height="2150" alt="레노바 × 포켓몬스터 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePokemon_5_1.jpg" width="600" height="4000" alt="레노바 × 포켓몬스터 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePokemon_5_2.jpg" width="600" height="1723" alt="레노바 × 포켓몬스터 상세페이지 5" loading="lazy" decoding="async"></div><div class="cs2-vis">
+              
+              <div class="case-ba" style="grid-template-columns:minmax(0,300px);"><figure><video src="../assets/639052ca5ce03189943bc8985cd71221.mp4" autoplay loop muted playsinline style="aspect-ratio:9/16;"></video></figure></div>
+            </div></div></div>
 </div>
 
 <div class="case-page" id="caseSimpsons">
@@ -2866,7 +2871,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
     <button class="close" data-case-close aria-label="닫기">✕</button>
   </div>
-  <div class="case-wrap">
+  <div class="case-wrap cs2"><div class="cs2-scope"><b>심슨 월드 한국어판</b><span>촬영 기획 · 디자인 기획 · 라이선스사 대응 — 모두 직접 수행</span></div><div class="cs2-left">
     <div class="case-hero">
       <div class="cover is-portrait"><img src="../assets/720d016d2fa5b9f3d342c34cbb1a634b.jpg" alt="심슨 월드 한국어판 가이드북 촬영 컷"></div>
       <div class="eyebrow">Case Study&nbsp;· Portfolio</div>
@@ -2886,11 +2891,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">라이선스사 대응</div><div class="detail">긴 피드백 대기 속 일정 관리, 사용 불가 판정을 받은 이미지 전면 재작업 후 2차 피드백 확보</div><div class="badge">직접 수행</div></div>
       </div>
     </div>
-    <div class="case-sec dpg-sec">
-      <div class="eyebrow">상세페이지 (Detail Page)</div>
-      <div class="dpg-hint">옆으로 넘기고, 각 화면은 위아래로 스크롤해 보세요 →</div>
-      <div class="dpg-strip"><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseSimpsons_1_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_1_2.jpg" width="600" height="1624" alt="심슨 월드 한국어판 상세페이지 1" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 01 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseSimpsons_2_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_2_2.jpg" width="600" height="3559" alt="심슨 월드 한국어판 상세페이지 2" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 02 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseSimpsons_3_1.jpg" width="600" height="3451" alt="심슨 월드 한국어판 상세페이지 3" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 03 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseSimpsons_4_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_4_2.jpg" width="600" height="3426" alt="심슨 월드 한국어판 상세페이지 4" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 04 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseSimpsons_5_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_5_2.jpg" width="600" height="1721" alt="심슨 월드 한국어판 상세페이지 5" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 05 / 05 ↕ 스크롤</figcaption></figure></div>
-    </div>
+    
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
 
@@ -2907,10 +2908,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-flow-row">
           <div class="lab"><span>02</span>해결</div>
           <div class="txt">
-            <p class="t-body">심슨의 노란색과 레드를 전면에 세운 <b>팬이 한눈에 알아보는 컬러 톤</b>으로 상세페이지를 디자인하고, <b>"15년 만의 부활"</b>, <b>"20년의 기록을 단 한 권에"</b>, <b>"오직 와디즈에서만"</b>이라는 세 가지 메시지로 기다림과 소장 가치, 한정성을 차례로 전달했습니다. 구성품과 책 내부 구조는 하단에 배치해, 자세히 보려고 내려온 사람에게 빠짐없이 전달했습니다.</p>            <p class="t-body">사용 불가 피드백을 받은 이미지는 <span style="white-space:nowrap">촬영·구성을</span> 빠르게 다시 정리해 수정본을 제출했고, <b>2차 피드백</b>을 받아 일정 안에서 상세페이지를 마무리했습니다.</p>            <div class="case-ba-block">
-              <div class="case-ba-title">상세페이지 영상 컷</div>
-              <div class="case-ba"><figure><video src="../assets/ea3e4aeb61ce2d46eeeebe07527c9610.mp4" autoplay loop muted playsinline style="aspect-ratio:4/5; object-fit:cover;"></video></figure><figure><video src="../assets/7dd64c3f2fa0358240774f5f098bf631.mp4" autoplay loop muted playsinline style="aspect-ratio:4/5; object-fit:cover;"></video></figure></div>
-            </div>
+            <p class="t-body">심슨의 노란색과 레드를 전면에 세운 <b>팬이 한눈에 알아보는 컬러 톤</b>으로 상세페이지를 디자인하고, <b>"15년 만의 부활"</b>, <b>"20년의 기록을 단 한 권에"</b>, <b>"오직 와디즈에서만"</b>이라는 세 가지 메시지로 기다림과 소장 가치, 한정성을 차례로 전달했습니다. 구성품과 책 내부 구조는 하단에 배치해, 자세히 보려고 내려온 사람에게 빠짐없이 전달했습니다.</p>            <p class="t-body">사용 불가 피드백을 받은 이미지는 <span style="white-space:nowrap">촬영·구성을</span> 빠르게 다시 정리해 수정본을 제출했고, <b>2차 피드백</b>을 받아 일정 안에서 상세페이지를 마무리했습니다.</p>            
           </div>
         </div>
       </div>
@@ -2927,7 +2925,10 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseSimpsons_1_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_1_2.jpg" width="600" height="1624" alt="심슨 월드 한국어판 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseSimpsons_2_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_2_2.jpg" width="600" height="3559" alt="심슨 월드 한국어판 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseSimpsons_3_1.jpg" width="600" height="3451" alt="심슨 월드 한국어판 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseSimpsons_4_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_4_2.jpg" width="600" height="3426" alt="심슨 월드 한국어판 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseSimpsons_5_1.jpg" width="600" height="4000" alt="심슨 월드 한국어판 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseSimpsons_5_2.jpg" width="600" height="1721" alt="심슨 월드 한국어판 상세페이지 5" loading="lazy" decoding="async"></div><div class="cs2-vis">
+              
+              <div class="case-ba"><figure><video src="../assets/ea3e4aeb61ce2d46eeeebe07527c9610.mp4" autoplay loop muted playsinline style="aspect-ratio:4/5; object-fit:cover;"></video></figure><figure><video src="../assets/7dd64c3f2fa0358240774f5f098bf631.mp4" autoplay loop muted playsinline style="aspect-ratio:4/5; object-fit:cover;"></video></figure></div>
+            </div></div></div>
 </div>
 
 <div class="case-page" id="caseLoL">
@@ -2935,7 +2936,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
     <button class="close" data-case-close aria-label="닫기">✕</button>
   </div>
-  <div class="case-wrap">
+  <div class="case-wrap cs2"><div class="cs2-scope"><b>리그 오브 레전드 × VIXUM 흡음보드</b><span>디자인 기획 · 촬영 기획 — 모두 직접 수행</span></div><div class="cs2-left">
     <div class="case-hero">
       <div class="cover is-portrait"><img src="../assets/0f8e162d8454de777ebf648f841f998e.jpg" alt="리그 오브 레전드 VIXUM 흡음보드 게이밍룸 연출 컷"></div>
       <div class="eyebrow">Case Study&nbsp;· Portfolio</div>
@@ -2954,11 +2955,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">촬영 기획</div><div class="detail">실제 게이밍 룸에 보드가 놓인 모습을 보여주는 연출 촬영 기획과 진행</div><div class="badge">직접 수행</div></div>
       </div>
     </div>
-    <div class="case-sec dpg-sec">
-      <div class="eyebrow">상세페이지 (Detail Page)</div>
-      <div class="dpg-hint">옆으로 넘기고, 각 화면은 위아래로 스크롤해 보세요 →</div>
-      <div class="dpg-strip"><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseLoL_1_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_1_2.jpg" width="600" height="826" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 1" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 01 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseLoL_2_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_2_2.jpg" width="600" height="826" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 2" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 02 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseLoL_3_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_3_2.jpg" width="600" height="1189" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 3" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 03 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseLoL_4_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_4_2.jpg" width="600" height="1622" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 4" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 04 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseLoL_5_1.jpg" width="600" height="3669" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 5" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 05 / 05 ↕ 스크롤</figcaption></figure></div>
-    </div>
+    
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
 
@@ -2975,14 +2972,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-flow-row">
           <div class="lab"><span>02</span>해결</div>
           <div class="txt">
-            <p class="t-body">라이선스사가 제공한 디자인 소스를 자유롭게 쓸 수 있었던 만큼, <b>리그 오브 레전드 게임 자체의 느낌을 최대한 살려</b> 깊은 네이비와 골드 톤, 엠블럼 프레임으로 상세페이지 전체를 구성했습니다. 챔피언 일러스트가 담긴 육각 보드는 게이밍 룸에서 <b>바로 덕질 공간이 되는 인테리어</b>로 보이도록 연출 촬영했습니다.</p>            <p class="t-body">기능은 "협곡에 들어설 준비를 모두 마친 지금!"처럼 게임 플레이어의 언어로 풀어 소개했고, 설치의 간편함과 반영구적인 사용성까지 포인트별로 정리했습니다.</p>            <div class="case-ba-block">
-              <div class="case-ba-title">라이선스 포인트&nbsp;· 설치&nbsp;· 사용성</div>
-              <div class="case-tiles cols-3">
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/7b399416d3154f7f70694f63027e98f1.jpg" alt="리그 오브 레전드 흡음보드 간편 셀프 시공 구간" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/88fa49a48edd9d0780283cc70ab290ab.jpg" alt="리그 오브 레전드 흡음보드 라이선스 프리미엄 구간" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/4158e14306a3e05ce242daff1e917251.jpg" alt="리그 오브 레전드 흡음보드 반영구 사용 구간" loading="lazy"></div></figure>
-              </div>
-            </div>
+            <p class="t-body">라이선스사가 제공한 디자인 소스를 자유롭게 쓸 수 있었던 만큼, <b>리그 오브 레전드 게임 자체의 느낌을 최대한 살려</b> 깊은 네이비와 골드 톤, 엠블럼 프레임으로 상세페이지 전체를 구성했습니다. 챔피언 일러스트가 담긴 육각 보드는 게이밍 룸에서 <b>바로 덕질 공간이 되는 인테리어</b>로 보이도록 연출 촬영했습니다.</p>            <p class="t-body">기능은 "협곡에 들어설 준비를 모두 마친 지금!"처럼 게임 플레이어의 언어로 풀어 소개했고, 설치의 간편함과 반영구적인 사용성까지 포인트별로 정리했습니다.</p>            
           </div>
         </div>
       </div>
@@ -2999,7 +2989,14 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseLoL_1_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_1_2.jpg" width="600" height="826" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseLoL_2_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_2_2.jpg" width="600" height="826" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseLoL_3_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_3_2.jpg" width="600" height="1189" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseLoL_4_1.jpg" width="600" height="4000" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseLoL_4_2.jpg" width="600" height="1622" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseLoL_5_1.jpg" width="600" height="3669" alt="리그 오브 레전드 × VIXUM 흡음보드 상세페이지 5" loading="lazy" decoding="async"></div><div class="cs2-vis">
+              
+              <div class="case-tiles cols-3">
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/7b399416d3154f7f70694f63027e98f1.jpg" alt="리그 오브 레전드 흡음보드 간편 셀프 시공 구간" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/88fa49a48edd9d0780283cc70ab290ab.jpg" alt="리그 오브 레전드 흡음보드 라이선스 프리미엄 구간" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/4158e14306a3e05ce242daff1e917251.jpg" alt="리그 오브 레전드 흡음보드 반영구 사용 구간" loading="lazy"></div></figure>
+              </div>
+            </div></div></div>
 </div>
 
 <div class="case-page" id="caseNourishing">
@@ -3288,14 +3285,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-flow-row">
           <div class="lab"><span>02</span>해결</div>
           <div class="txt">
-            <p class="t-body">디자인은 <b>덜어내는 쪽</b>으로 잡았습니다. 베이지와 네이비 중심의 절제된 색, 세리프 영문 타이틀과 넉넉한 여백으로 락포트의 클래식한 무드를 유지하고, 브랜드 히스토리와 50주년 엠블럼은 하나의 흐름으로 정리했습니다.</p>            <p class="t-body">메시지는 <b>연출 컷</b>이 맡았습니다. 맑은 계절의 햇살이 드는 실내와 도심의 야외를 오가며, 다양한 연령대를 떠올리게 하는 모델 구성과 코디로 같은 신발이 어떤 자리에도 어울린다는 것을 보여주었습니다. 계절감과 모델, 신발이 서로 어긋나지 않도록 톤을 맞추는 데 신경 썼습니다.</p>            <p class="t-body">기능은 "하루 종일 발이 활동하는 평균 8시간"처럼 <b>일상의 시간으로 풀어</b>, 편안함이 왜 필요한지 공감에서 출발하도록 구성했습니다.</p>            <div class="case-ba-block">
-              <div class="case-ba-title">연출 컷</div>
-              <div class="case-tiles cols-3">
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/0c2820c899a10db0c599a18371f0755f.jpg" alt="락포트 연출컷 도심 야외" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/129347723d0c17ce8cf72323853ec415.jpg" alt="락포트 연출컷 실내 소파" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/c4732f9f9bd3dfe66c9cde03890e561b.jpg" alt="락포트 연출컷 로퍼 착용 디테일" loading="lazy"></div></figure>
-              </div>
-            </div>
+            <p class="t-body">디자인은 <b>덜어내는 쪽</b>으로 잡았습니다. 베이지와 네이비 중심의 절제된 색, 세리프 영문 타이틀과 넉넉한 여백으로 락포트의 클래식한 무드를 유지하고, 브랜드 히스토리와 50주년 엠블럼은 하나의 흐름으로 정리했습니다.</p>            <p class="t-body">메시지는 <b>연출 컷</b>이 맡았습니다. 맑은 계절의 햇살이 드는 실내와 도심의 야외를 오가며, 다양한 연령대를 떠올리게 하는 모델 구성과 코디로 같은 신발이 어떤 자리에도 어울린다는 것을 보여주었습니다. 계절감과 모델, 신발이 서로 어긋나지 않도록 톤을 맞추는 데 신경 썼습니다.</p>            <p class="t-body">기능은 "하루 종일 발이 활동하는 평균 8시간"처럼 <b>일상의 시간으로 풀어</b>, 편안함이 왜 필요한지 공감에서 출발하도록 구성했습니다.</p>            
           </div>
         </div>
       </div>
@@ -3312,7 +3302,14 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_1_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_1_2.jpg" width="600" height="1545" alt="락포트 50주년 기념 캠페인 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_2_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_2_2.jpg" width="600" height="1563" alt="락포트 50주년 기념 캠페인 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_3_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_3_2.jpg" width="600" height="1710" alt="락포트 50주년 기념 캠페인 상세페이지 3" loading="lazy" decoding="async"></div></div></div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_1_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_1_2.jpg" width="600" height="1545" alt="락포트 50주년 기념 캠페인 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_2_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_2_2.jpg" width="600" height="1563" alt="락포트 50주년 기념 캠페인 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseRockport_3_1.jpg" width="600" height="4000" alt="락포트 50주년 기념 캠페인 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseRockport_3_2.jpg" width="600" height="1710" alt="락포트 50주년 기념 캠페인 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-vis">
+              
+              <div class="case-tiles cols-3">
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/0c2820c899a10db0c599a18371f0755f.jpg" alt="락포트 연출컷 도심 야외" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/129347723d0c17ce8cf72323853ec415.jpg" alt="락포트 연출컷 실내 소파" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/c4732f9f9bd3dfe66c9cde03890e561b.jpg" alt="락포트 연출컷 로퍼 착용 디테일" loading="lazy"></div></figure>
+              </div>
+            </div></div></div>
 </div>
 
 <div class="case-page" id="caseAIKeyword">
@@ -3963,7 +3960,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
     <button class="close" data-case-close aria-label="닫기">✕</button>
   </div>
-  <div class="case-wrap">
+  <div class="case-wrap cs2"><div class="cs2-scope"><b>로지텍 × 드래곤볼Z</b><span>기획 · 비주얼 디렉팅 · 디자인 · 라이선스사 대응 — 모두 직접 수행</span></div><div class="cs2-left">
     <div class="case-hero">
       <div class="cover"><img src="../assets/2d347b5d52295e64e548a3301c272c75.jpg" alt="로지텍 x 드래곤볼Z 콜라보 키보드 레트로 데스크 셋업"></div>
       <div class="eyebrow">Case Study&nbsp;· Portfolio</div>
@@ -3984,11 +3981,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">라이선스사 대응</div><div class="detail">까다로운 디자인 가이드라인 검수 대응 및 빠른 재수정</div><div class="badge">직접 수행</div></div>
       </div>
     </div>
-    <div class="case-sec dpg-sec">
-      <div class="eyebrow">상세페이지 (Detail Page)</div>
-      <div class="dpg-hint">옆으로 넘기고, 각 화면은 위아래로 스크롤해 보세요 →</div>
-      <div class="dpg-strip"><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseDBZ_1_1.jpg" width="600" height="2550" alt="로지텍 × 드래곤볼Z 상세페이지 1" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 01 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseDBZ_2_1.jpg" width="600" height="1775" alt="로지텍 × 드래곤볼Z 상세페이지 2" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 02 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseDBZ_3_1.jpg" width="600" height="3098" alt="로지텍 × 드래곤볼Z 상세페이지 3" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 03 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseDBZ_4_1.jpg" width="600" height="2238" alt="로지텍 × 드래곤볼Z 상세페이지 4" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 04 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/caseDBZ_5_1.jpg" width="600" height="2234" alt="로지텍 × 드래곤볼Z 상세페이지 5" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 05 / 05 ↕ 스크롤</figcaption></figure></div>
-    </div>
+    
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
 
@@ -4023,7 +4016,7 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseDBZ_1_1.jpg" width="600" height="2550" alt="로지텍 × 드래곤볼Z 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseDBZ_2_1.jpg" width="600" height="1775" alt="로지텍 × 드래곤볼Z 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseDBZ_3_1.jpg" width="600" height="3098" alt="로지텍 × 드래곤볼Z 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseDBZ_4_1.jpg" width="600" height="2238" alt="로지텍 × 드래곤볼Z 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseDBZ_5_1.jpg" width="600" height="2234" alt="로지텍 × 드래곤볼Z 상세페이지 5" loading="lazy" decoding="async"></div></div></div>
 </div>
 
 <div class="case-page" id="caseBookpleasure">
@@ -4596,27 +4589,9 @@ document.addEventListener('DOMContentLoaded', function(){
           <div class="txt">
             <p class="t-body">"기술력"을 말이 아니라 <b>소비자가 체감하는 차이</b>로 바꿨습니다. 어떤 효과를 영상으로 보여줄 수 있는지 촬영 기획 단계에서 먼저 조사하고, 현장 촬영을 디렉팅해 <span style="white-space:nowrap">노이즈·역광·해상도</span> 등의 전후 비교 영상을 만들고(촬영·편집은 포토그래퍼) 상세페이지에 넣었습니다.</p>
             <p class="t-body">상세페이지는 사장님의 고민에서 시작해 비용과 보장까지 판단에 필요한 <b>실질적인 내용을 더해</b> 진입장벽을 낮추는 방향으로 리뉴얼했습니다.</p>
-            <div class="case-ba-block">
-              <div class="case-ba-title">노이즈 보정</div>
-              <div class="case-ba">
-                <figure><video src="../assets/9db9e9d9055236d1640d5bb7fe562938.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
-                <figure><video src="../assets/b2b2f4468764c0f3fa6e30c219dc09e7.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
-              </div>
-            </div>
-            <div class="case-ba-block">
-              <div class="case-ba-title">역광 보정</div>
-              <div class="case-ba">
-                <figure><video src="../assets/8254690f49eb91aeba850246248784e9.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
-                <figure><video src="../assets/5f4fa12debb6e1f3d9a08151b70c456c.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
-              </div>
-            </div>
-            <div class="case-ba-block">
-              <div class="case-ba-title">해상도 개선</div>
-              <div class="case-ba">
-                <figure><video src="../assets/5d5b0abd7dbb9bca1314acd943e70b90.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
-                <figure><video src="../assets/7078ba0059ecf3665f092afb339031d1.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
-              </div>
-            </div>
+            
+            
+            
           </div>
         </div>
       </div>
@@ -4633,7 +4608,25 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_1_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_1_2.jpg" width="600" height="1889" alt="한화비전 키퍼 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_2_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_2_2.jpg" width="600" height="1903" alt="한화비전 키퍼 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_3_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_3_2.jpg" width="600" height="1877" alt="한화비전 키퍼 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_4_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_4_2.jpg" width="600" height="860" alt="한화비전 키퍼 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_5_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_5_2.jpg" width="600" height="2920" alt="한화비전 키퍼 상세페이지 5" loading="lazy" decoding="async"></div></div></div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_1_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_1_2.jpg" width="600" height="1889" alt="한화비전 키퍼 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_2_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_2_2.jpg" width="600" height="1903" alt="한화비전 키퍼 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_3_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_3_2.jpg" width="600" height="1877" alt="한화비전 키퍼 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_4_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_4_2.jpg" width="600" height="860" alt="한화비전 키퍼 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/caseHanwha_5_1.jpg" width="600" height="4000" alt="한화비전 키퍼 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/caseHanwha_5_2.jpg" width="600" height="2920" alt="한화비전 키퍼 상세페이지 5" loading="lazy" decoding="async"></div><div class="cs2-vis"><div class="cs2-pno">노이즈 보정</div>
+              
+              <div class="case-ba">
+                <figure><video src="../assets/9db9e9d9055236d1640d5bb7fe562938.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
+                <figure><video src="../assets/b2b2f4468764c0f3fa6e30c219dc09e7.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
+              </div>
+            </div><div class="cs2-vis"><div class="cs2-pno">역광 보정</div>
+              
+              <div class="case-ba">
+                <figure><video src="../assets/8254690f49eb91aeba850246248784e9.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
+                <figure><video src="../assets/5f4fa12debb6e1f3d9a08151b70c456c.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
+              </div>
+            </div><div class="cs2-vis"><div class="cs2-pno">해상도 개선</div>
+              
+              <div class="case-ba">
+                <figure><video src="../assets/5d5b0abd7dbb9bca1314acd943e70b90.mp4" autoplay loop muted playsinline></video><span class="tag">BEFORE</span></figure>
+                <figure><video src="../assets/7078ba0059ecf3665f092afb339031d1.mp4" autoplay loop muted playsinline></video><span class="tag after">AFTER</span></figure>
+              </div>
+            </div></div></div>
 </div>
 
 <div class="case-page" id="caseKilori">
@@ -4850,7 +4843,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button class="back" data-case-close>← 포트폴리오로 돌아가기</button>
     <button class="close" data-case-close aria-label="닫기">✕</button>
   </div>
-  <div class="case-wrap">
+  <div class="case-wrap cs2"><div class="cs2-scope"><b>플레이모빌 세종대왕 피규어</b><span>연출 촬영 디렉팅 · 미디어아트 협업 — 모두 직접 수행</span></div><div class="cs2-left">
     <div class="case-hero">
       <div class="cover"><img src="../assets/1cfb64fdae8d70f89c236d5ceaffee9f.jpg" alt="플레이모빌 세종대왕 피규어 일월오봉도 미디어아트 연출"></div>
       <div class="eyebrow">Case Study&nbsp;· Portfolio</div>
@@ -4869,11 +4862,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="case-contrib-row"><div class="area">미디어아트 협업</div><div class="detail">일월오봉도 미디어아트 원작가에게 직접 연락해 콜라보레이션 승인, 오픈 후 결과 공유</div><div class="badge">직접 수행</div></div>
       </div>
     </div>
-    <div class="case-sec dpg-sec">
-      <div class="eyebrow">상세페이지 (Detail Page)</div>
-      <div class="dpg-hint">옆으로 넘기고, 각 화면은 위아래로 스크롤해 보세요 →</div>
-      <div class="dpg-strip"><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePlaymobil_1_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_1_2.jpg" width="600" height="1925" alt="플레이모빌 세종대왕 피규어 상세페이지 1" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 01 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePlaymobil_2_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_2_2.jpg" width="600" height="1904" alt="플레이모빌 세종대왕 피규어 상세페이지 2" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 02 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePlaymobil_3_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_3_2.jpg" width="600" height="2072" alt="플레이모빌 세종대왕 피규어 상세페이지 3" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 03 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePlaymobil_4_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_4_2.jpg" width="600" height="1409" alt="플레이모빌 세종대왕 피규어 상세페이지 4" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 04 / 05 ↕ 스크롤</figcaption></figure><figure><div class="dpg-frame" tabindex="0"><img src="../madup/work/img/dp/casePlaymobil_5_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_5_2.jpg" width="600" height="2315" alt="플레이모빌 세종대왕 피규어 상세페이지 5" loading="lazy" decoding="async"></div><figcaption>상세페이지&nbsp;· 05 / 05 ↕ 스크롤</figcaption></figure></div>
-    </div>
+    
     <div class="case-sec" style="border-bottom:none;">
       <div class="eyebrow">문제 → 해결 → 결과</div>
 
@@ -4893,24 +4882,8 @@ document.addEventListener('DOMContentLoaded', function(){
             <p class="t-body">스튜디오 제품 컷이 아니라 <b>실제 장소에서 피규어가 1인칭이 되어 스토리를 담는 연출 촬영</b>을 진행했습니다. 광화문과 경복궁, 거리와 찻상까지 세종대왕 피규어가 오늘의 서울을 돌아다니는 장면으로 구성했습니다.</p>
             <p class="t-body">구성품에 포함된 <b>일월오봉도를 배경</b>으로 활용했는데, 프린트된 이미지가 아니라 <b>미디어아트</b>였습니다. 생동감 있는 표현으로 1인칭 시점의 재미에 완성도 있는 퀄리티를 더할 수 있었습니다.</p>
             <p class="t-body">이 미디어아트는 실제 작업한 작가에게 <b>직접 연락해 콜라보레이션 승인</b>을 받았고, 펀딩 오픈 후 내용을 공유해 만족스럽다는 피드백도 받았습니다.</p>
-            <div class="case-ba-block">
-              <div class="case-ba-title">일월오봉도 미디어아트 연출</div>
-              <div class="case-ba">
-                <figure><video src="../assets/13e1a6c213598aab7ce55bc67bd3f4e3.mp4" autoplay loop muted playsinline></video><span class="tag">낮</span></figure>
-                <figure><video src="../assets/662b2074c56c6b402a77249e783bb8b8.mp4" autoplay loop muted playsinline></video><span class="tag">밤</span></figure>
-              </div>
-            </div>
-            <div class="case-ba-block">
-              <div class="case-ba-title">현장 연출 촬영</div>
-              <div class="case-tiles cols-3">
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/d6e0efbc26bce32a4c595456dba14b2e.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 1" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/2b14231b74d8ed9383821cf5a4e98945.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 2" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/da0cee7563cfe9e65a288052be61e5f8.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 3" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/0f68ac7ef9e77fca7b684630d1b2eea3.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 4" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/bc71c5da4a6f90d3b7be0eddc44a5677.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 5" loading="lazy"></div></figure>
-                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/5b503a97e0ff802ffecbacdcfb93734b.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 6" loading="lazy"></div></figure>
-              </div>
-            </div>
+            
+            
             <div class="case-scrollrow">
             </div>
           </div>
@@ -4929,7 +4902,23 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
       </div>
     </div>
-  </div>
+  </div><div class="cs2-right"><div class="cs2-page"><img src="../madup/work/img/dp/casePlaymobil_1_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 1" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_1_2.jpg" width="600" height="1925" alt="플레이모빌 세종대왕 피규어 상세페이지 1" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePlaymobil_2_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 2" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_2_2.jpg" width="600" height="1904" alt="플레이모빌 세종대왕 피규어 상세페이지 2" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePlaymobil_3_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 3" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_3_2.jpg" width="600" height="2072" alt="플레이모빌 세종대왕 피규어 상세페이지 3" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePlaymobil_4_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 4" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_4_2.jpg" width="600" height="1409" alt="플레이모빌 세종대왕 피규어 상세페이지 4" loading="lazy" decoding="async"></div><div class="cs2-page"><img src="../madup/work/img/dp/casePlaymobil_5_1.jpg" width="600" height="4000" alt="플레이모빌 세종대왕 피규어 상세페이지 5" loading="lazy" decoding="async"><img src="../madup/work/img/dp/casePlaymobil_5_2.jpg" width="600" height="2315" alt="플레이모빌 세종대왕 피규어 상세페이지 5" loading="lazy" decoding="async"></div><div class="cs2-vis">
+              
+              <div class="case-ba">
+                <figure><video src="../assets/13e1a6c213598aab7ce55bc67bd3f4e3.mp4" autoplay loop muted playsinline></video><span class="tag">낮</span></figure>
+                <figure><video src="../assets/662b2074c56c6b402a77249e783bb8b8.mp4" autoplay loop muted playsinline></video><span class="tag">밤</span></figure>
+              </div>
+            </div><div class="cs2-vis">
+              
+              <div class="case-tiles cols-3">
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/d6e0efbc26bce32a4c595456dba14b2e.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 1" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/2b14231b74d8ed9383821cf5a4e98945.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 2" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/da0cee7563cfe9e65a288052be61e5f8.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 3" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/0f68ac7ef9e77fca7b684630d1b2eea3.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 4" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/bc71c5da4a6f90d3b7be0eddc44a5677.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 5" loading="lazy"></div></figure>
+                <figure class="case-tile is-cover is-portrait"><div class="ph"><img src="../assets/5b503a97e0ff802ffecbacdcfb93734b.jpg" alt="플레이모빌 세종대왕 피규어 현장 연출 컷 6" loading="lazy"></div></figure>
+              </div>
+            </div></div></div>
 </div>
 
 
@@ -5112,6 +5101,17 @@ document.addEventListener('DOMContentLoaded', function(){
     var vh=sc.clientHeight-80, eh=el.offsetHeight; el.style.top=(eh>vh?(vh-eh+24):24)+'px'; }); }
   window.addEventListener('resize',fit);
   document.addEventListener('click',function(e){ if(e.target.closest('[data-case]')){ setTimeout(fit,300); setTimeout(fit,1500); } });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.case-page .case-gallery').forEach(function(g){
+    var kids=Array.prototype.slice.call(g.children); if(kids.length<3) return;
+    var t=document.createElement('div'); t.className='roll-track';
+    kids.forEach(function(k){ t.appendChild(k); });
+    kids.forEach(function(k){ var c=k.cloneNode(true); c.setAttribute('aria-hidden','true'); t.appendChild(c); });
+    g.appendChild(t); g.classList.add('is-roll'); g.style.setProperty('--dur', (kids.length*6)+'s');
+  });
 })();
 </script>
 </body>
